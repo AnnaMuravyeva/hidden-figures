@@ -1,3 +1,4 @@
+
 export const figures = [
   {
     id: 'gordon',
@@ -18,7 +19,7 @@ Later in life, Gordon moved to Chicago, where she joined Marcus Garvey’s Unive
 
     legacy: `Gordon's work challenges the common perception of Black nationalism as a movement primarily led and shaped by men. She was a political organizer who developed her own movement, and mobilized people around her vision of liberation. Her story also highlights the importance of class within Black liberation movements. The concerns of working-class African Americans were central to her organizing, demonstrating that racial liberation was closely connected to economic independence. Although Gordon's approach differed from that of activists who fought for integration, voting rights, and equal access to American institutions, her work represents another important perspective within the broader struggle for Black liberation.
 
-“We want to set the world on fire, we want freedom and justice and a chance to build for ourselves. And if we must set the world on fire … we will, like other men, die for the realization of our dreams.”`
+“We want to set the world on fire, we want freedom and justice and a chance to build for ourselves. And if we must set the world on fire … we will, like other men, die for the realization of our dreams.” — Mittie Maude Lena Gordon`
   },
 
   {
@@ -40,9 +41,7 @@ Moore also viewed Black liberation as an international struggle. She developed r
 
 Ashley D. Farmer's Queen Mother seeks to address this historical erasure by reconstructing Moore's life and recognizing her as an important political thinker. Moore's legacy demonstrates that liberation involves addressing historical injustices and creating the economic and political conditions necessary for liberation.
 
-“You don’t need to start from scratch, you have to claim what is yours.”
-
-— Audley Moore`
+“You don’t need to start from scratch, you have to claim what is yours.” — Audley Moore`
   },
 
   {
@@ -64,17 +63,13 @@ Her experiences eventually led her to make education a central part of her civil
 
 The Citizenship Schools also trained local community members to become teachers themselves. This allowed the program to expand across the South and reach thousands of people. According to Hall et al. (2010), Citizenship School teachers collectively educated more than 25,000 people. “Had it not been for Clark and her mastery at teaching illiterate adult Blacks how to read and write, the 1965 Voting Rights Act would have been meaningless because Southern states had successfully disenfranchised the majority of the population by establishing gerrymandered districts, the grandfather's all-white primaries, and high poll taxes and by requiring Blacks to pass literacy and citizenship tests before they were allowed to register to vote.” Barnett, 169
 
-“I think I train the people in that community to do their own talking.”
-
-— Septima Clark.`,
+“I think I train the people in that community to do their own talking.” — Septima Clark.`,
 
     legacy: `Clark's work demonstrates that education can be a powerful tool for political and social change. While marches and public demonstrations were important aspects of the Civil Rights Movement, education helped make long-term political participation possible. Clark also openly criticized the sexism she experienced within civil rights organizations. She observed that women performed much of the work necessary to sustain the movement but were frequently excluded from leadership positions and historical accounts. She felt the men around her often did not do a good job of listening to or including her or other women. “In stories about the Civil Rights Movement you hear mostly about the Black ministers. But if you talk to the women who were there, you’ll hear another story. I think the Civil Rights Movement would never have taken off if some women hadn’t started to speak up.”
 
 Her experiences reveal that the struggle for racial equality did not automatically eliminate gender inequality within the movement itself. Clark's legacy challenges traditional ideas of leadership. Her work demonstrates the importance of empowering others and creating communities capable of advocating for themselves.
 
-“They did many things to help in the Civil Rights Movement, but you’ll never see it put down anywhere in any of the reports.”
-
-— Septima Clark, quoted in Hall et al. (2010, p. 52).`
+“They did many things to help in the Civil Rights Movement, but you’ll never see it put down anywhere in any of the reports.” — Septima Clark, quoted in Hall et al. (2010, p. 52).`
   },
 
   {
@@ -110,9 +105,7 @@ Richardson also recognized that racial inequality could not be addressed solely 
 
 The movement achieved several concrete results, including a job training program for 200 unemployed Cambridge residents in 1964.
 
-“The attack now has to be directed toward the economic and political structure of a community if any real progress is to be made.”
-
-— Gloria Richardson, quoted in Young (2022, p. 223).`,
+“The attack now has to be directed toward the economic and political structure of a community if any real progress is to be made.” — Gloria Richardson, quoted in Young (2022, p. 223).`,
 
     legacy: `Richardson's activism challenges the common portrayal of the Civil Rights Movement as a movement united around the philosophy of nonviolence. Her work demonstrates that Black activists developed different strategies depending on their circumstances and understanding of liberation. She also challenged traditional gender expectations. Armed self-defense and radical political leadership were often associated with men, yet Richardson became a prominent woman who openly defended these approaches. Her leadership further demonstrates that Black women developed political ideas, determined movement strategies, and represented their communities in negotiations.
 

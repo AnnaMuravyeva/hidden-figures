@@ -826,3 +826,20 @@
   color: var(--gold);
 }
 
+/* Preserve paragraph and quotation breaks in the timeline text. */
+
+.figure-description {
+  white-space: pre-line;
+}
+
+.sources h2 {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 700px) {
+  .hero-footer > span:first-child {
+    max-width: 80%;
+    line-height: 1.6;
+  }
+}
+

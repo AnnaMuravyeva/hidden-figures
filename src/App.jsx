@@ -73,7 +73,7 @@ function App() {
           </div>
 
           <div className="hero-footer">
-            <span>INSPIRED BY QUEEN MOTHER · ASHLEY D. FARMER</span>
+            <span>ANNA MURAVYEVA · NDEYE KHADIDIATOU MBODJ</span>
             <span>01 — 05</span>
           </div>
         </section>
@@ -101,6 +101,10 @@ function App() {
             struggle for Black liberation.
           </p>
 
+          <p>
+            Through this project, we hope to bring forward other women whose names deserve to be up there with Martin Luther King, Rosa Parks, and more. Women whose work has served, and continues to serve Black communities.
+          </p>
+
           <button className="text-button" onClick={explore}>
             Meet the women <span>↓</span>
           </button>
@@ -121,21 +125,6 @@ function App() {
           <span className="section-label">04 / THE ARCHIVE</span>
           <h2>Sources &amp; Further Reading</h2>
 
-          <h3 style={{ marginTop: "2rem", marginBottom: "1rem", color: "var(--gold)" }}>Primary Sources &amp; Oral Histories</h3>
-          <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
-            Hall, J. D., Walker, E. P., Charron, K. M., Cline, D. P., &amp; Clark, S. P. (2010). Voices from the Southern Oral History Program: “I train the people to do their own talking”: Septima Clark and women in the civil rights movement.
-            <em>Southern Cultures, 16</em>(2), 31–52.
-            {" "}
-            <a href="https://www.jstor.org/stable/26214111" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>
-              Read source ↗
-            </a>
-          </p>
-          <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
-            Harris, M. (1996, July 17). Still working to ‘get it right’.
-            <em>The Washington Post</em>, p. A13.
-          </p>
-
-          <h3 style={{ marginTop: "2rem", marginBottom: "1rem", color: "var(--gold)" }}>Secondary Sources</h3>
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Barnett, B. M. (1993). Invisible southern Black women leaders in the civil rights movement: The triple constraints of gender, race, and class.
             <em>Gender &amp; Society, 7</em>(2), 162–182.
@@ -144,6 +133,7 @@ function App() {
               Read source ↗
             </a>
           </p>
+
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Duran, J. (2015/2016). Women of the civil rights movement: Black feminism and social progress.
             <em>Philosophia Africana, 17</em>(2), 65–73.
@@ -152,10 +142,12 @@ function App() {
               Read source ↗
             </a>
           </p>
+
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Farmer, A. D. (2025).
             <em>Queen mother: Black nationalism, reparations, and the untold story of Audley Moore.</em> Pantheon.
           </p>
+
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Gyant, L. (1996). Passing the torch: African American women in the civil rights movement.
             <em>Journal of Black Studies, 26</em>(5), 629–647.
@@ -164,6 +156,21 @@ function App() {
               Read source ↗
             </a>
           </p>
+
+          <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
+            Hall, J. D., Walker, E. P., Charron, K. M., Cline, D. P., &amp; Clark, S. P. (2010). Voices from the Southern Oral History Program: “I train the people to do their own talking”: Septima Clark and women in the civil rights movement.
+            <em>Southern Cultures, 16</em>(2), 31–52.
+            {" "}
+            <a href="https://www.jstor.org/stable/26214111" target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)", textDecoration: "underline" }}>
+              Read source ↗
+            </a>
+          </p>
+
+          <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
+            Harris, M. (1996, July 17). Still working to ‘get it right’.
+            <em>The Washington Post</em>, p. A13.
+          </p>
+
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Lott, M. (2017). The relationship between the “invisibility” of African American women in the American civil rights movement of the 1950s and 1960s and their portrayal in modern film.
             <em>Journal of Black Studies, 48</em>(4), 331–354.
@@ -172,6 +179,7 @@ function App() {
               Read source ↗
             </a>
           </p>
+
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Nance, T. A. (1996). Hearing the missing voice.
             <em>Journal of Black Studies, 26</em>(5), 543–559.
@@ -180,6 +188,7 @@ function App() {
               Read source ↗
             </a>
           </p>
+
           <p style={{ marginBottom: "1.25rem", overflowWrap: "anywhere" }}>
             Young, J. A. (2022). Gloria Richardson, armed self-defense, and Black liberation in Cambridge, Maryland.
             <em>The Journal of African American History, 107</em>(2), 212–237.
@@ -202,4 +211,5 @@ function App() {
 }
 
 export default App
+
 
