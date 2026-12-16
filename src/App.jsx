@@ -95,14 +95,17 @@ function App() {
           </p>
 
           <p>
+            Through this project, we hope to bring forward other
+            women whose names deserve to be up there with Martin
+            Luther King, Rosa Parks, and more. Women whose work
+            has served, and continues to serve Black communities.
+          </p>
+
+          <p>
             Inspired by Ashley D. Farmer's Queen Mother, this
             exhibition explores the lives, work, and legacies
             of five women whose activism helped shape the
             struggle for Black liberation.
-          </p>
-
-          <p>
-            Through this project, we hope to bring forward other women whose names deserve to be up there with Martin Luther King, Rosa Parks, and more. Women whose work has served, and continues to serve Black communities.
           </p>
 
           <button className="text-button" onClick={explore}>
@@ -116,6 +119,8 @@ function App() {
           <p>
             Explore the lives and legacies of the women
             who helped shape Black liberation movements.
+            The timeline highlights key periods and milestones
+            in each woman's activism.
           </p>
 
           <Timeline />

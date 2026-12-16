@@ -77,7 +77,7 @@ Her experiences reveal that the struggle for racial equality did not automatical
     name: 'McCree L. Harris',
     initials: 'MH',
     period: '1961',
-    years: '',
+    years: '1934–2000',
     theme: 'Community Organizing',
     image: '/images/harris.jpeg',
 
